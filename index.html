@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Glowtide</title>
+  <!-- YouTube Playables SDK: must load before the game code -->
+  <script src="https://www.youtube.com/game_api/v1"></script>
+  <script type="module" crossorigin src="./assets/index-p7dOTiC6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BQ3C5jt8.css">
+</head>
+<body>
+  <div class="stage">
+    <canvas id="game" aria-label="Glowtide"></canvas>
+    <div id="overlay" class="overlay" data-mode="menu">
+      <div class="logo" role="img" aria-label="Glowtide"><span class="g1">GLOW</span><span class="g2">TIDE</span></div>
+      <h2 id="overlay-title"></h2>
+      <p id="overlay-text" data-i18n="tagline">Drift through the deep. Outshine the dark.</p>
+      <button id="start" disabled>LOADING...</button>
+      <p class="hint hint-kbd" data-i18n="hintKbd"></p>
+      <p class="hint hint-touch" data-i18n="hintTouch"></p>
+    </div>
+    <div id="controls" class="controls">
+      <div id="stick-zone" class="stick-zone"><div id="stick-base" class="stick-base"><div id="stick-knob" class="stick-knob"></div></div></div>
+      <button id="fire-btn" class="fire-btn" type="button" aria-label="Fire"></button>
+    </div>
+  </div>
+</body>
+</html>
